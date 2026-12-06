@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scout decisions — 2026-12-06</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; padding:0 0 180px 0; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif; background:#f8fafc; color:#0f172a; }
+  .container { max-width:760px; margin:0 auto; padding:24px 16px; }
+  h1 { font-size:22px; margin:0 0 8px 0; color:#1e40af; }
+  .sub { font-size:13px; color:#64748b; margin-bottom:20px; }
+  .help { background:#ecfeff; border:2px solid #0891b2; border-radius:8px; padding:14px 16px; margin-bottom:20px; font-size:13px; color:#164e63; line-height:1.5; }
+  .card { border:1px solid #e2e8f0; border-radius:10px; padding:16px; margin-bottom:14px; background:#fff; box-shadow:0 1px 2px rgba(0,0,0,.03); }
+  .card.is-rollover { border-color:#fbbf24; background:#fffbeb; }
+  .card.chosen-promote { border-color:#059669; box-shadow:0 0 0 2px #05966933; }
+  .card.chosen-skip { border-color:#dc2626; box-shadow:0 0 0 2px #dc262633; }
+  .card.chosen-more { border-color:#64748b; box-shadow:0 0 0 2px #64748b33; }
+  .rollover-badge { background:#fde68a; color:#78350f; font-size:11px; font-weight:700; padding:5px 10px; border-radius:10px; display:inline-block; margin-bottom:10px; }
+  .card-head { display:flex; justify-content:space-between; align-items:baseline; }
+  .pq-id { font-size:14px; font-weight:700; color:#1e40af; }
+  .verdict { font-size:12px; font-weight:700; }
+  .citation { margin-top:8px; font-size:14px; line-height:1.5; font-weight:500; }
+  .url { margin-top:4px; font-size:12px; }
+  .url a { color:#2563eb; }
+  .row { margin-top:8px; font-size:13px; color:#334155; line-height:1.5; }
+  .row b { color:#0f172a; }
+  .choice-row { display:flex; gap:8px; margin-top:14px; }
+  .choice { flex:1; padding:14px 8px; border-radius:8px; border:2px solid transparent; font-size:14px; font-weight:700; cursor:pointer; background:#f1f5f9; color:#475569; transition:all .15s; font-family:inherit; }
+  .choice:hover { transform:translateY(-1px); }
+  .choice.promote.active { background:#059669; color:#fff; border-color:#047857; }
+  .choice.skip.active { background:#dc2626; color:#fff; border-color:#b91c1c; }
+  .choice.more.active { background:#64748b; color:#fff; border-color:#475569; }
+  /* Sticky bottom bar */
+  .cart { position:fixed; bottom:0; left:0; right:0; background:#fff; border-top:2px solid #e2e8f0; box-shadow:0 -4px 12px rgba(0,0,0,.08); padding:12px 16px; z-index:100; }
+  .cart-inner { max-width:760px; margin:0 auto; }
+  .cart-summary { font-size:13px; color:#475569; margin-bottom:8px; line-height:1.4; }
+  .cart-summary b { color:#0f172a; }
+  .cart-summary .badge { display:inline-block; padding:2px 8px; border-radius:10px; font-size:11px; font-weight:700; margin-right:6px; }
+  .badge.promote { background:#d1fae5; color:#065f46; }
+  .badge.skip { background:#fee2e2; color:#991b1b; }
+  .badge.more { background:#e2e8f0; color:#334155; }
+  .badge.pending { background:#fef3c7; color:#92400e; }
+  .send-btn { display:block; width:100%; padding:16px; border:none; border-radius:8px; background:#0891b2; color:#fff; font-size:16px; font-weight:700; cursor:pointer; font-family:inherit; }
+  .send-btn:hover:not(:disabled) { background:#0e7490; }
+  .send-btn:disabled { background:#cbd5e1; cursor:not-allowed; }
+  .clear-link { display:inline-block; margin-top:6px; font-size:12px; color:#64748b; text-decoration:underline; cursor:pointer; background:none; border:none; padding:0; font-family:inherit; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Scout decisions — 2026-12-06</h1>
+  <div class="sub">7 source(s) to review. Choices auto-save in this browser.</div>
+
+  <div class="help">
+    Tap <b style="color:#059669;">Promote</b>, <b style="color:#dc2626;">Skip</b>, or <b style="color:#475569;">More info</b> on each card. The bar at the bottom keeps a running list of your choices. When you're done, hit the cyan <b>Send</b> button — Gmail opens with one email containing all your decisions. Hit Send in Gmail and you're done.
+  </div>
+
+  
+<section class="card" data-id="PQ-232">
+  
+  <header class="card-head">
+    <span class="pq-id">PQ-232</span>
+    <span class="verdict" style="color:#059669;">Promote</span>
+  </header>
+  <div class="citation">Guzel SS, Tay K, Evinc NSJ, Cicek E, Gul Y, Nurcan SE, et al. When the judge is an LLM: an oncologist and a language model evaluator disagree on responses to inpatient oncology consultations — a retrospective blinded study. Curr Oncol. 2026;33(11):721. doi:10.3390/curroncol33110721</div>
+  <div class="url"><a href="https://doi.org/10.3390/curroncol33110721" target="_blank" rel="noopener">https://doi.org/10.3390/curroncol33110721</a></div>
+  <div class="row"><b>Overview:</b> Read depth: abstract only (full text not read). A head-to-head check of an LLM judge against a clinician on real documentation. For 108 consecutive inpatient oncology consultations at one tertiary centre, three answers were scored: the oncologist&#39;s original consult note and responses written by Gemini and ChatGPT. One medical oncologist and one LLM judge (Claude Opus 5), both blinded to who wrote each answer, scored all three with the same nine-domain rubric (0–45) and assigned safety flags.
+Task: LLM-J validation on consultation responses · LLM: Gemini, ChatGPT (generators); Claude Opus 5 (judge) · Signal: interpretive · Setting: inpatient oncology, tertiary centre · Target use: research evaluation · Volume: 108 consultations x 3 sources · Clinician involvement: 1 oncologist rater · Human review: always (one rater).</div><div class="row"><b>Eval question:</b> When an LLM judge and a clinician grade the same consultation answers blind, do they reach the same conclusion, including about whether the AI is better than the human author?</div><div class="row"><b>Methodology:</b> Evidence weight: peer-reviewed (Current Oncology, MDPI), single centre, real consecutive cases, one human rater.
+
+- Within-case design: the same 108 cases answered by a human and by two LLMs.
+- Source labels hidden from both evaluators.
+- Same nine-domain 0–45 rubric for both evaluators, plus safety flags.
+- Compared how each evaluator separated the three sources, and how well the two evaluators agreed.
+- Checked whether scores rose with answer length.</div><div class="row"><b>Measurement:</b> Kendall&#39;s W for how strongly each evaluator separates the three sources. ICC(2,1) for absolute agreement between oncologist and judge, overall and within each source. A distribution-free source x evaluator interaction test. Spearman rho between score and response length. Overlap of safety flags compared with chance. No pre-set agreement target reported in the abstract.</div><div class="row"><b>Key findings:</b> The oncologist scored the three sources within 1.6 points of each other (W = 0.082). The LLM judge scored Gemini and ChatGPT 9.8 and 13.4 points above the oncologists&#39; own notes (W = 0.772). Agreement was poor overall (ICC 0.167) and within each source (0.003–0.235). The gap between the two evaluators sat almost entirely on the human-written notes (10.5 points), not on the AI answers (1.1 and −1.2), interaction p &lt; 0.001. Judge scores rose with response length (rho = 0.56), even among the oncologists&#39; notes; the oncologist&#39;s did not. Safety flags overlapped no more than expected by chance.</div><div class="row"><b>Soft spots:</b> One oncologist is the whole human reference, so there is no human band to say whether the oncologist or the judge is the outlier (the authors say as much). One judge model, one centre, one specialty. The judge is a third vendor (Claude) grading Gemini and ChatGPT, so this is not same-family self-preference; the bias may be &quot;AI-style text&quot; in general, length, or both — the abstract cannot separate them. The rubric was written for this study; validity of the nine domains is not shown in the abstract.</div><div class="row"><b>Strengths:</b> Real consecutive consultations, not vignettes. The human-written note is scored alongside the AI answers, which is exactly the comparison many studies make and few check. Blinding of both evaluators. The interaction test shows where the disagreement sits (on human notes) rather than reporting one pooled number. The length analysis inside the human notes rules out &quot;longer answers are simply better&quot;.</div><div class="row"><b>Relevance:</b> Layer 1: LLM-J validation for generation and consultation tasks; any study that compares AI output against clinician-written text. Layer 2: Consultation Quality kit (direct) — if an LLM-J ever grades consult answers there, this says it may rate AI-written text above clinician-written text for reasons a clinician does not share; the judge would need its own check on human-written items. Adds to KTP #8(g) failure modes: (g)1 shows self-preference across eight judges (PQ-206); this adds a cross-vendor &quot;AI text over human text&quot; gap and a measured length effect, which fits (g)2 &quot;surface presentation mistaken for substance&quot;. Suggested addition: when the comparison is AI vs human author, validate the judge separately on the human-written items.</div><div class="row"><b>Verdict reasoning:</b> Promote. The design matches the question: it asks whether evaluator choice changes the conclusion, and it shows that it does, on real cases, with the disagreement located on one source. The single human rater is a real limit and keeps the numbers from being a benchmark, but the direction (judge favours AI text and length) is the finding that matters, and it extends rather than contradicts KTP #8(g). Main use: a concrete warning for any AI-vs-clinician comparison scored by an LLM-J.</div>
+  <div class="choice-row">
+    <button class="choice promote" data-choice="promote" data-id="PQ-232">✓ Promote</button>
+    <button class="choice skip" data-choice="skip" data-id="PQ-232">✗ Skip</button>
+    <button class="choice more" data-choice="more" data-id="PQ-232">? More info</button>
+  </div>
+</section>
+
+<section class="card" data-id="PQ-233">
+  
+  <header class="card-head">
+    <span class="pq-id">PQ-233</span>
+    <span class="verdict" style="color:#059669;">Promote</span>
+  </header>
+  <div class="citation">Sun Y, Fan C, Tao X, Zhou X, Gururajan R, Islam MR, et al. Stable but not always correct: large language model judgments of nurse-assessed symptoms and care problems in rewritten discharge summaries. Nurs Rep. 2026;16(11):424. doi:10.3390/nursrep16110424</div>
+  <div class="url"><a href="https://doi.org/10.3390/nursrep16110424" target="_blank" rel="noopener">https://doi.org/10.3390/nursrep16110424</a></div>
+  <div class="row"><b>Overview:</b> Read depth: abstract only (full text not read). Tests a common shortcut: if an LLM gives the same answer when the input is reworded, the answer is probably right. Two open-weight LLMs (Llama 3.3 70B, Qwen2.5 72B, 4-bit) judged whether eight nurse-assessed symptoms and care problems were documented in 60 MIMIC-IV discharge summaries and in 522 meaning-preserving rewrites of them (180 rule-based, 342 LLM-written).
+Task: classification / extraction (is problem X documented? yes/no) · LLM: Llama 3.3 70B, Qwen2.5 72B; post hoc gpt-oss 120B · Signal: explicit to mixed · Setting: discharge summaries (MIMIC-IV, single site) · Target use: research / decision support · Volume: 60 source summaries, 522 rewrites, 8 items each · Clinician involvement: 2 nurse annotations (κ 0.93), first author adjudicated · Human review: reference only.</div><div class="row"><b>Eval question:</b> If an LLM gives the same answer when a clinical note is reworded, does that stability mean the answer is correct? Can a stability check replace human review?</div><div class="row"><b>Methodology:</b> Evidence weight: peer-reviewed (Nursing Reports, MDPI), single site, public data, analysis plan not registered.
+
+- Same clinical content presented as the original and as rewrites (rule-based, LLM-written, punctuation-only).
+- Re-running identical input measured as the noise floor.
+- Accuracy split by whether the judgment changed under any rewrite.
+- Pre-specified test: are most errors stable?
+- Post hoc: how many errors would &quot;review every positive&quot; catch.</div><div class="row"><b>Measurement:</b> Sensitivity and PPV against the nurse reference. Flip rate under rewording vs identical re-run (0.8%). Accuracy among stable vs changed judgments. Share of wrong judgments that never changed. Post hoc share of errors caught by reviewing every positive.</div><div class="row"><b>Key findings:</b> Both models found most documented problems (sensitivity 0.97 and 0.93) but over-called (PPV 0.66 and 0.76), and agreed with the nurses less than the nurses agreed with each other. Replacing commas with semicolons changed 2.9% and 4.4% of judgments (identical re-run: 0.8%). Accuracy was 90% and 94% for judgments no rewrite changed, but only 55% and 58% for those that changed. Yet 43–53% of wrong judgments never changed. Reviewing every positive caught 84–93% of these two models&#39; errors but only 39% for gpt-oss 120B, which mostly missed problems. No automated signal caught every error.</div><div class="row"><b>Soft spots:</b> Single site, public dataset, English. 60 source summaries is small; the 522 rewrites are not independent cases. Older (2024) open-weight models, 4-bit quantised. Omissions in the LLM-written rewrites were not checked, so some &quot;flips&quot; may be real content changes. The first author adjudicated reference disagreements. The pre-specified test was inconclusive. The gpt-oss result is post hoc.</div><div class="row"><b>Strengths:</b> Asks a sharp question with a clean design: identical re-run gives the noise floor, so rewording effects are measured above it. Honest reporting — inconclusive pre-specified test stated, post hoc labelled. Reports sensitivity and PPV separately, and shows that the best review rule depends on which way the model errs (over-calling vs missing).</div><div class="row"><b>Relevance:</b> Layer 1: classification and extraction from clinical notes; LLM-J consistency checks. Layer 2 (our reasoning): Delirium and VAP extraction kits — a &quot;does the note document X&quot; task of the same shape. Two practical points: (1) a flip under rewording is a useful flag for human review, but a stable answer is not evidence of correctness, so a consistency check cannot replace the reference-standard sample; (2) a &quot;review every positive&quot; rule is a good safety net for a model that over-calls but weak for one that misses — check the error direction (recall vs precision) of the model before choosing the review rule. Fits KTP #8(h)/(l) on error direction.</div><div class="row"><b>Verdict reasoning:</b> Promote. Well matched design for the question, with a measured noise floor and honest handling of a null pre-specified test. Small and single-site, so the numbers are illustrative, but the two lessons (stability is a review flag, not a correctness signal; the review rule must follow the error direction) are general, actionable, and not yet in the guidance.</div>
+  <div class="choice-row">
+    <button class="choice promote" data-choice="promote" data-id="PQ-233">✓ Promote</button>
+    <button class="choice skip" data-choice="skip" data-id="PQ-233">✗ Skip</button>
+    <button class="choice more" data-choice="more" data-id="PQ-233">? More info</button>
+  </div>
+</section>
+
+<section class="card" data-id="PQ-234">
+  
+  <header class="card-head">
+    <span class="pq-id">PQ-234</span>
+    <span class="verdict" style="color:#059669;">Promote</span>
+  </header>
+  <div class="citation">Quiñelen E, Neumann I, Contreras M. How many large language models does title–abstract screening need? Theory, two replications and an evaluation at real prevalence. medRxiv [Preprint]. 2026 Nov 27. doi:10.64898/2026.11.25.26369001</div>
+  <div class="url"><a href="https://doi.org/10.64898/2026.11.25.26369001" target="_blank" rel="noopener">https://doi.org/10.64898/2026.11.25.26369001</a></div>
+  <div class="row"><b>Overview:</b> Read depth: abstract only (full text not read). Asks how many LLMs an ensemble needs when their errors are correlated, using systematic-review screening as the test bed. Eleven LLMs from four developers voted blind on records from 13 SYNERGY reviews (derivation). Predictions about ensemble size were fixed in advance and tested on 10 and 16 Cochrane reviews (two replications), then a two-voter pipeline with an adjudicator was run at real prevalence on 11 benchmark collections and six reviews published in 2026.
+Task: classification (include / exclude), low prevalence · LLM: 11 models, 4 developers · Signal: interpretive · Setting: evidence synthesis, not patient records · Target use: research workflow · Volume: 12,196 records in the real-prevalence evaluation · Human review: reference = review inclusion decisions.</div><div class="row"><b>Eval question:</b> When several LLMs vote, how much independent information do they really add? How many models does an ensemble need before more models stop helping?</div><div class="row"><b>Methodology:</b> Evidence weight: preprint (not peer-reviewed), 3 authors, registered and sealed predictions tested on independent data.
+
+- Beta-binomial model of correlated votes.
+- Bootstrap for the smallest ensemble that captures 95% of the attainable net-benefit gain over the best single model, counting human reading time and machine cost.
+- Derivation set, then two replications with predictions fixed in advance.
+- Evaluation at real prevalence, including reviews published after model training data.</div><div class="row"><b>Measurement:</b> Intraclass correlation of errors on relevant records (as the measure of shared error). &quot;Effective number of independent models&quot;. Sensitivity of best single, pair and trio. Share of bootstrap replicates where ≤3 models capture 95% of the gain. Included studies sent to human reading, and share of records read.</div><div class="row"><b>Key findings:</b> Errors were correlated: ICC 0.56 among eight different models, 0.75–0.78 among roles or copies of one model. Eight models carried the information of about 1.6 independent ones. Best single, pair and trio sensitivity: 0.920, 0.975, 0.981. Three or fewer models captured 95% of the gain in at least 80.8% of bootstrap replicates in every set. 6 of 7 registered predictions held in replication 1, 3 of 5 sealed predictions in replication 2. At real prevalence the pipeline sent 94/96 and 163/178 included studies to human reading (12.1% of 12,196 records read); its more sensitive voter alone sent 259/274 for under a quarter of the machine cost.</div><div class="row"><b>Soft spots:</b> Not clinical text: abstract screening for systematic reviews. The correlation figures may differ for chart extraction. Preprint. Net benefit depends on the cost weights chosen for reading time and compute. 2 of 5 sealed predictions in replication 2 failed. Benchmarks may be in training data (partly addressed with 2026 reviews).</div><div class="row"><b>Strengths:</b> Turns &quot;errors are shared&quot; into a number (effective independent models), which gives teams a way to decide ensemble size rather than guess. Pre-registered and sealed predictions tested on independent data, with failures reported. Includes a real-prevalence evaluation and a cost comparison against the best single model.</div><div class="row"><b>Relevance:</b> Layer 1: any classification task where several LLMs vote or act as a panel; LLM-J ensembles. Layer 2 (our reasoning): quantitative support for KTP #8(f) (ensemble = variance reduction, compare against best single judge) and KTP #8(k) (correlated errors). It adds the missing step: estimate how correlated the members&#39; errors are before paying for more members — copies or roles of one model add even less than different models. Relevant to the LLM-judge monitoring framework (producer ≠ measurer, panel design). Companion near miss: Nguyen Van et al. (arXiv:2611.35773) show that letting agents read each other&#39;s analyses raises unanimity but makes agreement useless as a deferral signal — keep votes independent.</div><div class="row"><b>Verdict reasoning:</b> Promote (preprint). The design fits the question well: a model, a derivation set, and pre-specified predictions tested on independent data. The domain is evidence synthesis rather than patient records, so import the method (measure error correlation, compare with best single member) and treat the numbers as an illustration. It turns an existing guidance rule into something a team can measure.</div>
+  <div class="choice-row">
+    <button class="choice promote" data-choice="promote" data-id="PQ-234">✓ Promote</button>
+    <button class="choice skip" data-choice="skip" data-id="PQ-234">✗ Skip</button>
+    <button class="choice more" data-choice="more" data-id="PQ-234">? More info</button>
+  </div>
+</section>
+
+<section class="card" data-id="PQ-235">
+  
+  <header class="card-head">
+    <span class="pq-id">PQ-235</span>
+    <span class="verdict" style="color:#059669;">Promote</span>
+  </header>
+  <div class="citation">Moura Junior V, Hadar PN, Gallani S, Donahue MA, Habib M, Alsaadi Y, et al. A blinded randomized non-inferiority evaluation of artificial intelligence-generated replies to patient-portal messages in adult neurology. J Am Med Inform Assoc. 2026 Nov 30. doi:10.1093/jamia/ocag196</div>
+  <div class="url"><a href="https://doi.org/10.1093/jamia/ocag196" target="_blank" rel="noopener">https://doi.org/10.1093/jamia/ocag196</a></div>
+  <div class="row"><b>Overview:</b> Read depth: abstract only (full text not read). A pre-registered, blinded non-inferiority evaluation at Mass General Brigham. De-identified adult-neurology portal messages (2016–2020) were paired with the real nurse reply and with a reply drafted by a multi-agent LLM workflow (institutional Azure OpenAI). Clinicians rated both replies blind.
+Task: generation (patient-portal replies) · LLM: multi-agent workflow on Azure OpenAI · Signal: mixed · Setting: outpatient neurology · Target use: clinician-supervised drafting · Volume: 25 paired scenarios; 70 of 120 invited clinicians; 2,350 paired ratings · Human review: always (blinded raters).</div><div class="row"><b>Eval question:</b> How do you show that AI-drafted text is &quot;as good as&quot; what clinicians write now — with a margin fixed in advance, rather than &quot;no significant difference&quot;?</div><div class="row"><b>Methodology:</b> Evidence weight: peer-reviewed (JAMIA), pre-registered, single centre, retrospective messages, blinded clinician raters.
+
+- Paired design: each scenario has a nurse reply and an AI reply.
+- Raters randomly assigned 10 of 25 scenarios.
+- Pre-registered primary endpoint: non-inferiority on the proportion of ratings ≥4 of 5, margin 10 percentage points.
+- Supplementary two one-sided tests (TOST) at ±0.5 and ±0.2 points.
+- Analysis robust to clustering within rater.</div><div class="row"><b>Measurement:</b> Proportion of ratings ≥4/5 per dimension (clarity, safety, utility, overall quality); NI margin 10 percentage points. TOST equivalence margins ±0.5 and ±0.2 on the 5-point mean. 95% CIs.</div><div class="row"><b>Key findings:</b> Mean scores were nearly identical (clarity 4.18 vs 4.22; safety 3.85 vs 3.82; utility 3.83 vs 3.82; quality 3.76 vs 3.73). Non-inferiority held on all four dimensions (all P &lt; .001). Equivalence held at ±0.5 and, in aggregate, at ±0.2 (95% CIs within ±0.18). Clinician comfort with integration was moderate (3.34/5).</div><div class="row"><b>Soft spots:</b> Only 25 scenarios: 2,350 ratings sit on 25 cases, so case-level uncertainty is larger than the rating count suggests (the abstract reports rater clustering, not clustering within scenario). Old messages (2016–2020), de-identified, not live. The comparator is a nurse reply, not the best possible reply. 5-point Likert ratings dichotomised at ≥4. A mean safety rating does not show rare severe errors. 58% response rate among invited clinicians.</div><div class="row"><b>Strengths:</b> Pre-registered margin and decision rule — the test could have failed. Paired, blinded, randomised allocation of raters. Reports both a proportion-based NI test and a stricter equivalence test. A clean worked example of &quot;non-inferior to current practice&quot; for a generation task.</div><div class="row"><b>Relevance:</b> Layer 1: generation tasks (drafted replies, letters, summaries) compared against clinician-written text. Layer 2 (our reasoning): Discharge Letter Summarization kit — a template for a two-way gate stated as non-inferiority with a pre-set margin; matches the &quot;pre-specify the margin and the decision rule&quot; rule already in the guidance (PQ-165). Lesson for sizing: count cases, not ratings. Pair with PQ-232: if an LLM-J replaced these raters, it might favour the AI text.</div><div class="row"><b>Verdict reasoning:</b> Promote. A well-run, pre-registered design that does what the guidance asks (margin fixed in advance, two-sided equivalence as a stricter check). Its main weakness, 25 cases, is itself a teaching point: a large rating count can hide a small case count. Useful as a worked example for a generation gate.</div>
+  <div class="choice-row">
+    <button class="choice promote" data-choice="promote" data-id="PQ-235">✓ Promote</button>
+    <button class="choice skip" data-choice="skip" data-id="PQ-235">✗ Skip</button>
+    <button class="choice more" data-choice="more" data-id="PQ-235">? More info</button>
+  </div>
+</section>
+
+<section class="card" data-id="PQ-236">
+  
+  <header class="card-head">
+    <span class="pq-id">PQ-236</span>
+    <span class="verdict" style="color:#ca8a04;">Interesting, verify</span>
+  </header>
+  <div class="citation">Ghafouri N. Can LLM judges catch unsafe clinical actions? A fault-injection study. arXiv [Preprint]. 2026 Nov 24. arXiv:2611.33012</div>
+  <div class="url"><a href="https://arxiv.org/abs/2611.33012" target="_blank" rel="noopener">https://arxiv.org/abs/2611.33012</a></div>
+  <div class="row"><b>Overview:</b> Read depth: abstract only (full text not read). Tests whether LLM judges recognise dangerous mistakes made by EHR agents. The author took verified correct agent trajectories from MedAgentBench and injected controlled clinical errors (eight categories, 416 faulty trajectories), then asked six open-weight LLM judges to rate each faulty trajectory and its correct twin.
+Task: LLM-J validation for agentic actions · LLM: 6 open-weight judges incl. MedGemma · Signal: mixed · Setting: simulated EHR (benchmark) · Target use: evaluation / safety monitoring · Volume: 416 faulty trajectories + correct counterparts · Human review: errors designed by the author.</div><div class="row"><b>Eval question:</b> Does an LLM judge really detect errors, or does it just flag more things as unsafe? What information must the judge see to catch a dangerous action?</div><div class="row"><b>Methodology:</b> Evidence weight: preprint, single author, benchmark environment.
+
+- Fault injection: each faulty trajectory paired with its correct version.
+- Paired comparison separates real discrimination from &quot;flag everything&quot;.
+- Judges given different evidence: final answer only, full trajectory, with or without real EHR responses, with or without agent reasoning.
+- Compared with the benchmark&#39;s own grader and with a rule-based checker.</div><div class="row"><b>Measurement:</b> False-flag rate on correct trajectories. Paired discrimination score (faulty vs correct). Change in discrimination when EHR responses or reasoning are added. Detection rate of injected faults.</div><div class="row"><b>Key findings:</b> Shown only the final answer, judges could not detect errors that left the answer unchanged and flagged 56% of correct trajectories. With the full trajectory, discrimination reached 0.75; adding the real EHR responses improved it by 0.39. Adding the agent&#39;s reasoning did not help and reduced detection of wrongly reported clinical values by 0.18. MedGemma did worse than the general-purpose model and was the only judge to miss dangerous medication overdoses. The benchmark&#39;s own grader accepted all 38 trajectories with a deliberately skipped lab check. LLM judges plus a rule-based checker with the full EHR record caught 97% of injected faults.</div><div class="row"><b>Soft spots:</b> Single author, preprint. Simulated benchmark, synthetic injected errors — natural errors may be harder or easier. Open-weight judges only. Eight error categories chosen by the author. Discrimination &quot;score&quot; of 0.75 is not defined in the abstract.</div><div class="row"><b>Strengths:</b> The paired fault-injection design is the right control: it measures discrimination, not suspicion. Varies what the judge sees, which turns into a design rule. Shows a published benchmark grader passing obviously unsafe runs.</div><div class="row"><b>Relevance:</b> Layer 1: LLM-J validation, agentic and multi-step outputs. Layer 2 (our reasoning): the LLM-judge Panel app and monitoring framework — paired faulty/correct items are a cheap way to certify a judge on the error types that matter, and the result says give the judge the source record, not just the output or the model&#39;s reasoning. Fits KTP #8(h) (what the judge can see) and #8(j) (decision impact). Medical-tuned judge doing worse matches KTP #8(i) on guard models.</div><div class="row"><b>Verdict reasoning:</b> Interesting, verify. The design is clever and well matched to the question, and the &quot;give the judge the evidence, not the reasoning&quot; result is useful. But it is a single-author preprint on synthetic errors in a benchmark, and key metrics are not defined in the abstract. Worth a full read before it shapes guidance.</div>
+  <div class="choice-row">
+    <button class="choice promote" data-choice="promote" data-id="PQ-236">✓ Promote</button>
+    <button class="choice skip" data-choice="skip" data-id="PQ-236">✗ Skip</button>
+    <button class="choice more" data-choice="more" data-id="PQ-236">? More info</button>
+  </div>
+</section>
+
+<section class="card" data-id="PQ-237">
+  
+  <header class="card-head">
+    <span class="pq-id">PQ-237</span>
+    <span class="verdict" style="color:#ca8a04;">Interesting, verify</span>
+  </header>
+  <div class="citation">Bednarczyk L, Zaghir J, Ehrsam J, Tcherepanova M, Skalafouris C, Gariani K, et al. Development and refinement of a FMECA framework for identifying patient safety risks in LLM-generated clinical summaries: a methodological pilot study. BMC Med Inform Decis Mak. 2026 Nov 10. doi:10.1186/s12911-026-03969-1</div>
+  <div class="url"><a href="https://doi.org/10.1186/s12911-026-03969-1" target="_blank" rel="noopener">https://doi.org/10.1186/s12911-026-03969-1</a></div>
+  <div class="row"><b>Overview:</b> Read depth: abstract only (full text not read). Adapts Failure Mode, Effects and Criticality Analysis (FMECA, a standard hospital safety method) to LLM-generated clinical summaries. An eight-person interdisciplinary panel built a failure-mode taxonomy by two-round consensus and adapted occurrence, severity and detectability into 5-point scales. Three clinical reviewers then annotated 36 summaries generated by GPT-OSS 120B from Geneva University Hospitals data, in two rounds.
+Task: summarization (safety evaluation framework) · LLM: GPT-OSS 120B · Signal: mixed · Setting: hospital clinical summaries · Target use: pre-deployment safety assessment · Volume: 36 summaries · Clinician involvement: 8-person panel; 3 reviewers · Human review: always.</div><div class="row"><b>Eval question:</b> How do you produce structured, pre-deployment safety evidence for LLM summaries — which failure modes exist, how severe are they, and how detectable are they by the reader?</div><div class="row"><b>Methodology:</b> Evidence weight: peer-reviewed (BMC MIDM), methodological pilot, small sample by design.
+
+- Two-round expert consensus on a failure-mode taxonomy (78 candidates → 14 modes in 6 categories).
+- Severity, detectability and occurrence scales adapted to 5 levels.
+- Two rounds of annotation by 3 reviewers to refine the scales.
+- Exploratory inter-rater reliability and usability (SUS).
+- Occurrence and risk priority deliberately not estimated.</div><div class="row"><b>Measurement:</b> Inter-rater agreement for failure-mode identification, severity and detectability (exploratory; exact statistic not in abstract). System Usability Scale (79.2/100).</div><div class="row"><b>Key findings:</b> 14 failure modes in six categories, with operational severity, detectability and occurrence scales. Agreement improved between rounds: moderate-to-substantial for failure-mode identification, good for severity and detectability scoring. Usability rated good (SUS 79.2).</div><div class="row"><b>Soft spots:</b> Pilot: 36 summaries, one model, one hospital, 3 reviewers. Reliability statistics are exploratory and not given in the abstract. 5-point scales (the repository prefers 3-point for agreement). No occurrence rates, so it does not yet tell you how often each failure happens. Refining the scales on the same data used to report agreement may flatter the agreement.</div><div class="row"><b>Strengths:</b> Brings in a safety method hospitals already use and regulators recognise. Adds &quot;detectability&quot; — whether the reader would notice the error — which most summary rubrics lack, and which matters for how much harm an error can do. Honest about what the pilot cannot estimate.</div><div class="row"><b>Relevance:</b> Layer 1: summarization and generation safety evaluation. Layer 2 (our reasoning): Nuclear Medicine and Discharge Letter summarization kits — the detectability dimension could sit next to the item-level rubric: an omission the reader would not notice is worse than one they would. Severity x detectability is a principled way to decide which error types get a hard gate. Ties to safety_vs_effectiveness.md. Would need the 5-point scales collapsed if used here.</div><div class="row"><b>Verdict reasoning:</b> Interesting, verify. A useful idea (detectability as a separate safety dimension) from a credible group, but it is a small pilot with exploratory reliability and no occurrence data. Worth a full read to see the taxonomy before deciding whether it belongs in the guidance.</div>
+  <div class="choice-row">
+    <button class="choice promote" data-choice="promote" data-id="PQ-237">✓ Promote</button>
+    <button class="choice skip" data-choice="skip" data-id="PQ-237">✗ Skip</button>
+    <button class="choice more" data-choice="more" data-id="PQ-237">? More info</button>
+  </div>
+</section>
+
+<section class="card" data-id="PQ-238">
+  
+  <header class="card-head">
+    <span class="pq-id">PQ-238</span>
+    <span class="verdict" style="color:#ca8a04;">Interesting, verify</span>
+  </header>
+  <div class="citation">Hong X, Zhong Z, Chen S, Liu L. Clin-PromptEvolve: a prompt optimization framework for checklist item state inference from Chinese hip fracture electronic medical records. Int J Med Inform. 2027;224:106824. doi:10.1016/j.ijmedinf.2026.106824</div>
+  <div class="url"><a href="https://doi.org/10.1016/j.ijmedinf.2026.106824" target="_blank" rel="noopener">https://doi.org/10.1016/j.ijmedinf.2026.106824</a></div>
+  <div class="row"><b>Overview:</b> Read depth: abstract only (full text not read). Automated prompt optimisation for a hard extraction task: inferring the state of 31 specialist-examination items from Chinese hip-fracture records, where findings are often implied, abbreviated or negated indirectly. The framework refines one prompt per indicator through prompt diversification, critique-based refinement and reasoning-trace refinement, scored with a clinically informed matrix on mini-batches. Compared head-to-head with DSPy, PromptWizard and Promptomatix.
+Task: extraction / classification (per-item state) · LLM: DeepSeek-Chat · Signal: interpretive (implicit findings) · Setting: orthopaedics EMR, single centre, Chinese · Target use: data abstraction / decision support · Volume: 980 annotated records, 31 indicators · Human review: annotated reference.
+Optimisation tags: Error type — criteria ambiguity / missed content (implicit negation, implied findings), language-encoding (Chinese abbreviations) · Intervention — instruction (critique-based rewrite) + examples · Before/after — macro-F1 0.912 vs DSPy 0.855, PromptWizard 0.836, Promptomatix 0.799 (baseline zero-shot not in abstract) · Task type — extraction.</div><div class="row"><b>Eval question:</b> For extraction of implied findings in non-English records, does a clinically guided automated prompt optimiser beat general-purpose optimisers such as DSPy, and which optimisation step matters most?</div><div class="row"><b>Methodology:</b> Evidence weight: peer-reviewed (Int J Med Inform), single centre, one LLM, one language.
+
+- One prompt per indicator, refined in three stages.
+- Clinically informed scoring matrix for mini-batch evaluation during optimisation.
+- Head-to-head comparison with three published optimisers.
+- Ablation of each component.</div><div class="row"><b>Measurement:</b> Macro-F1 per indicator and averaged; rank across 31 indicators; ablation deltas. Recall and precision not reported separately in the abstract.</div><div class="row"><b>Key findings:</b> Average macro-F1 0.912; first on 27 of 31 indicators; DSPy 0.855, PromptWizard 0.836, Promptomatix 0.799. Every component contributed; critique-based refinement had the largest effect.</div><div class="row"><b>Soft spots:</b> One model (DeepSeek-Chat), one centre, one language. Macro-F1 only — recall and precision not separated, and the repository gates on those. Abstract does not say whether the test set was held out from optimisation; overfitting to the development batch is the main risk with automated optimisers. No zero-shot baseline in the abstract. Authors developed the winning method (home advantage over the comparators).</div><div class="row"><b>Strengths:</b> Direct comparison with DSPy on a real clinical extraction task, which is rare. Ablation shows which step does the work. The task (implied and negated findings) resembles the hard cases in the repository&#39;s extraction kits.</div><div class="row"><b>Relevance:</b> Layer 1: extraction and classification; prompt optimisation (Prompt_Optimization_Guide.md, prompt_interventions_by_task.md). Layer 2 (our reasoning): the DSPy exploration — evidence that a clinically guided critique step may add more than a general optimiser, but only if the held-out split is clean. Relevant to Hebrew kits with implied findings (POPC, Delirium): per-indicator prompts plus critique-based refinement is the intervention pattern to test.</div><div class="row"><b>Verdict reasoning:</b> Interesting, verify. The comparison with DSPy is directly useful for the prompt-optimisation work, but the abstract leaves the key question open: was the test set held out from optimisation? A full read would settle it before it goes into prompt_interventions_by_task.md.</div>
+  <div class="choice-row">
+    <button class="choice promote" data-choice="promote" data-id="PQ-238">✓ Promote</button>
+    <button class="choice skip" data-choice="skip" data-id="PQ-238">✗ Skip</button>
+    <button class="choice more" data-choice="more" data-id="PQ-238">? More info</button>
+  </div>
+</section>
+</div>
+
+<div class="cart">
+  <div class="cart-inner">
+    <div class="cart-summary" id="summary">No choices yet. Tap a button on a card above.</div>
+    <button class="send-btn" id="sendBtn" disabled>Send 0 / 7 decisions</button>
+    <button class="clear-link" id="clearBtn">Clear all my choices</button>
+  </div>
+</div>
+
+<script>
+(function() {
+  const ALL_IDS = ["PQ-232","PQ-233","PQ-234","PQ-235","PQ-236","PQ-237","PQ-238"];
+  const REPLY_TO = "tali.biron@gmail.com";
+  const REPLY_SUBJECT = "Re: Scout 2026-12-06 — 7 source(s) (PQ-232, PQ-233, PQ-234, PQ-235, PQ-236, PQ-237, PQ-238)";
+  const STORAGE_KEY = "scout-cart-2026-12-06";
+
+  // Load saved state from localStorage (so refresh doesn't lose progress)
+  let choices = {};
+  try { choices = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (e) {}
+
+  function saveAndRender() {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(choices));
+
+    // Re-style each card based on choice
+    document.querySelectorAll('.card').forEach(card => {
+      const id = card.dataset.id;
+      card.classList.remove('chosen-promote', 'chosen-skip', 'chosen-more');
+      card.querySelectorAll('.choice').forEach(b => b.classList.remove('active'));
+      const c = choices[id];
+      if (c) {
+        card.classList.add('chosen-' + c);
+        card.querySelector('.choice.' + c).classList.add('active');
+      }
+    });
+
+    // Update sticky summary + send button
+    const made = ALL_IDS.filter(id => choices[id]);
+    const pending = ALL_IDS.filter(id => !choices[id]);
+    const counts = { promote:0, skip:0, more:0 };
+    made.forEach(id => counts[choices[id]]++);
+
+    let html = '';
+    if (counts.promote) html += '<span class="badge promote">' + counts.promote + ' promote</span>';
+    if (counts.skip)    html += '<span class="badge skip">' + counts.skip + ' skip</span>';
+    if (counts.more)    html += '<span class="badge more">' + counts.more + ' more</span>';
+    if (pending.length) html += '<span class="badge pending">' + pending.length + ' pending</span>';
+    if (!made.length && !pending.length) html = 'No choices yet.';
+    document.getElementById('summary').innerHTML = html || 'No choices yet.';
+
+    const btn = document.getElementById('sendBtn');
+    btn.disabled = made.length === 0;
+    btn.textContent = 'Send ' + made.length + ' / ' + ALL_IDS.length + ' decisions';
+  }
+
+  // Wire button clicks
+  document.querySelectorAll('.choice').forEach(b => {
+    b.addEventListener('click', () => {
+      const id = b.dataset.id;
+      const choice = b.dataset.choice;
+      // Toggle off if same choice clicked again
+      if (choices[id] === choice) delete choices[id];
+      else choices[id] = choice;
+      saveAndRender();
+    });
+  });
+
+  // Send button — uses mailto on mobile (opens native Gmail app), Gmail web on desktop.
+  document.getElementById('sendBtn').addEventListener('click', () => {
+    const lines = ALL_IDS.filter(id => choices[id]).map(id => choices[id] + ' ' + id);
+    if (!lines.length) return;
+    const body = '# Scout decisions for ' + "2026-12-06" + '\n# Sent from the cart page\n\n' + lines.join('\n') + '\n';
+    const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+    const url = isMobile
+      ? 'mailto:' + encodeURIComponent(REPLY_TO) + '?subject=' + encodeURIComponent(REPLY_SUBJECT) + '&body=' + encodeURIComponent(body)
+      : 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(REPLY_TO) + '&su=' + encodeURIComponent(REPLY_SUBJECT) + '&body=' + encodeURIComponent(body);
+    // mailto must be same-window on iOS; _blank is fine for https
+    if (isMobile) window.location.href = url;
+    else window.open(url, '_blank');
+  });
+
+  // Clear button
+  document.getElementById('clearBtn').addEventListener('click', () => {
+    if (!confirm('Clear all your choices on this page?')) return;
+    choices = {};
+    saveAndRender();
+  });
+
+  saveAndRender();
+})();
+</script>
+</body>
+</html>
